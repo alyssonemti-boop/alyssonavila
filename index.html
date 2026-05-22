@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="estilo.css">
+	<title>Corrida — Jogo Personalizado</title>
+	<style>
+		@media (max-width:420px){body{font-size:14px}}
+	</style>
+</head>
+<body>
+	<main class="container">
+		<h1>Corrida</h1>
+		<div class="hud">
+			<div class="score">Pontuação: <span id="score">0</span></div>
+			<div class="speed">Velocidade: <span id="speed">0</span></div>
+		</div>
+
+		<div class="game-area">
+			<canvas id="game" width="480" height="720"></canvas>
+			<div class="overlay">
+				<button id="startBtn">Iniciar</button>
+				<button id="pauseBtn">Pausar</button>
+				<button id="restartBtn">Reiniciar</button>
+			</div>
+		</div>
+
+		<p class="controls">Use ← → ou toque nas bordas para mover.</p>
+	</main>
+
+	<script src="jogo.js"></script>
+</body>
+</html>
